@@ -1,0 +1,286 @@
+/* ===============================
+   PRODUCT CONTAINER
+==================================*/
+.product-container {
+  padding: 20px;
+  max-width: 1400px;
+  margin: auto;
+
+  .section-title {
+    text-align: center;
+    margin-bottom: 25px;
+
+    h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #222;
+    }
+  }
+}
+
+/* ===============================
+   PRODUCT GRID
+==================================*/
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* ===============================
+   PRODUCT CARD
+==================================*/
+.product-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  padding-bottom: 15px;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+}
+
+/* PRODUCT IMAGE */
+.product-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* PRODUCT INFO */
+.product-info {
+  padding: 15px;
+
+  .name {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+
+  .short {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e63946;
+  }
+}
+
+/* BUTTON GROUP */
+.btn-group {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+
+  button {
+    flex: 1;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+  }
+}
+
+.cart-btn {
+  background: #1d3557;
+  color: #fff;
+
+  &:hover {
+    background: #457b9d;
+  }
+}
+
+.view-btn {
+  background: #457b9d;
+  color: #fff;
+
+  &:hover {
+    background: #1d3557;
+  }
+}
+
+.remove-btn {
+  background: #e63946;
+  color: #fff;
+
+  &:hover {
+    background: #b11b29;
+  }
+}
+
+/* ===============================
+   CART BOX
+==================================*/
+.cart-box {
+  margin-top: 40px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+
+  h3 {
+    margin-bottom: 15px;
+  }
+
+  .empty {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+    padding: 10px 0;
+  }
+}
+
+.cart-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+
+  img {
+    width: 60px;
+    height: 60px;
+    border-radius: 6px;
+    object-fit: cover;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.remove-small {
+  margin-left: auto;
+  background: #e63946;
+  color: white;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+
+  &:hover {
+    background: #b11b29;
+  }
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+==================================*/
+@media (max-width: 768px) {
+  .product-image img {
+    height: 180px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+
+    button {
+      width: 100%;
+    }
+  }
+
+  .cart-row img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-info .name {
+    font-size: 18px;
+  }
+
+  .price {
+    font-size: 16px;
+  }
+
+  h2 {
+    font-size: 22px !important;
+  }
+}
+
+
+
+
+
+/* CART BAR UNDER NAVBAR */
+.cart-bar {
+  width: 100%;
+  background: #f8f9fa;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+
+  position: sticky;
+  top: 60px; /* Adjust to your navbar height */
+  z-index: 999;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* CART BUTTON */
+.cart-navbar-btn {
+  background: #e63946;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+
+  &:hover {
+    background: #b11b29;
+  }
+}
+
+/* TOTAL AMOUNT TEXT */
+.total-amount {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1d3557;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .cart-bar {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .cart-navbar-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .total-amount {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .cart-navbar-btn {
+    font-size: 13px;
+  }
+
+  .total-amount {
+    font-size: 14px;
+  }
+}
+
+
+
+
+

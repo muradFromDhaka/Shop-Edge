@@ -1,0 +1,49 @@
+<div class="product-card" *ngIf="product">
+  
+  <div class="image-container">
+    <img [src]="product.ProductImageUrl" alt="{{ product.ProductName }}" />
+  </div>
+
+  <div class="content">
+
+    <h2>{{ product.ProductName }}</h2>
+    <p class="sku">SKU: {{ product.ProductSku }}</p>
+
+    <h3 class="price">$ {{ product.ProductPrice }}</h3>
+
+    <p class="short-name">{{ product.ProductShortName }}</p>
+
+    <p class="description">
+      {{ product.ProductDescription }}
+    </p>
+
+    <div class="details-grid">
+      <div class="detail">
+        <label>Category ID</label>
+        <span>{{ product.CategoryId }}</span>
+      </div>
+
+      <div class="detail">
+        <label>Delivery Time</label>
+        <span>{{ product.DeliveryTimeSpan }}</span>
+      </div>
+
+      <div class="detail">
+        <label>Created</label>
+        <span>{{ product.CreatedDate }}</span>
+      </div>
+
+      <div class="detail">
+        <label>User ID</label>
+        <span>{{ product.UserId }}</span>
+      </div>
+    </div>
+<button routerLink="/layout/list" style="background: yellowgreen; color: antiquewhite;">Back to List</button>
+  </div>
+  
+
+</div>
+
+<div class="no-product" *ngIf="!product">
+  <p>Loading product...</p>
+</div>

@@ -1,0 +1,25 @@
+<div class="user-container">
+  <div class="top-links">
+    <a routerLink="/user/userForm">Add New User</a>
+    <a routerLink="/layout/home">Back to Admin Home</a>
+  </div>
+
+  <div class="user-card" *ngFor="let user of users">
+    <div class="user-image">
+      <img [src]="user.image" [alt]="user.name" />
+    </div>
+
+    <div class="user-details">
+      <h3 class="user-name">{{ user.name }}</h3>
+      <p class="user-email">{{ user.email }}</p>
+      <p class="user-address">{{ user.address }}</p>
+      <span class="user-role">{{ user.roll }}</span>
+    </div>
+
+    <div class="right-btn">
+      <button class="btn view" [routerLink]="['/user/viewUser', user.id]">View</button>
+      <button class="btn edit" [routerLink]="['/user/editUser', user.id]">Edit</button>
+      <button class="delete-btn" (click)="delete(user.id!)">Delete</button>
+    </div>
+  </div>
+</div>

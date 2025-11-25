@@ -1,0 +1,15 @@
+<nav class="navbar">
+  <div class="nav-brand">Admin Panel</div>
+
+  <ul class="nav-links">
+    <li><a routerLink="/layout/list" routerLinkActive="active">Product_List</a></li>
+    <li><a routerLink="/order/orderList" routerLinkActive="active">Order_List</a></li>
+    <li><a routerLink="/user/userList" routerLinkActive="active">User_List</a></li>
+    <li><a routerLink="/user/userList" routerLinkActive="active"  (click)="logout()">Logout</a></li>
+  </ul>
+</nav>
+
+<div class="content">
+<router-outlet></router-outlet>
+</div>
+

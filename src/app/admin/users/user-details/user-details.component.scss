@@ -1,0 +1,66 @@
+.user-details-card {
+  display: flex;
+  flex-direction: row;
+  background-color: beige;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  max-width: 600px;
+  margin: 40px auto;
+  align-items: center;
+  gap: 24px;
+
+  .user-image {
+    flex-shrink: 0;
+
+    img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #4a90e2;
+    }
+  }
+
+  .user-info {
+    flex: 1;
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+      color: #333333;
+    }
+
+    p {
+      font-size: 1rem;
+      margin: 4px 0;
+      color: #555555;
+
+      strong {
+        color: #222222;
+      }
+    }
+
+    button {
+      margin-top: 16px;
+      padding: 10px 20px;
+      background-color: #4a90e2;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+
+      &:hover {
+        background-color: #357ab8;
+      }
+    }
+  }
+}
+
+.no-user {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 1.2rem;
+  color: #888888;
+}

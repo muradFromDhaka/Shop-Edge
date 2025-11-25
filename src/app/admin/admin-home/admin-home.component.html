@@ -1,0 +1,42 @@
+<div class="home-container">
+  <header>
+    <h1>Admin Dashboard</h1>
+    <p>Welcome to ShopEdge Admin Panel</p>
+  </header>
+
+  <div class="dashboard-cards">
+    <div class="card">
+      <h2>{{ users.length || 0 }}</h2>
+      <p>Total Users</p>
+      <button routerLink="/user/userList">View Users</button>
+    </div>
+
+    <!-- <div class="card">
+      <h2>{{ vendors.length || 0 }}</h2>
+      <p>Total Vendors</p>
+      <button routerLink="/vendor/vendorList">View Vendors</button>
+    </div> -->
+
+    <div class="card">
+      <h2>{{ products?.length || 0 }}</h2>
+      <p>Total Products</p>
+      <button routerLink="/layout/list">View Products</button>
+    </div>
+
+    <div class="card">
+      <h2>{{ orders.length || 0 }}</h2>
+      <p>Total Orders</p>
+      <button routerLink="/order/orderList">View Orders</button>
+    </div>
+  </div>
+
+  <div class="quick-links">
+    <h3>Quick Actions</h3>
+    <div class="links">
+      <a routerLink="/user/userForm">Add User</a>
+      <a routerLink="/layout/form">Add Product</a>
+    </div>
+  </div>
+</div>
+
+

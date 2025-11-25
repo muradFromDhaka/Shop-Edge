@@ -1,0 +1,238 @@
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+
+  button {
+    padding: 10px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+    color: #fff;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.18);
+      background: linear-gradient(135deg, #43a047, #1b5e20);
+    }
+
+    &.active {
+      background: #0288d1;
+      color: white;
+      box-shadow: 0 4px 10px rgba(2, 136, 209, 0.3);
+    }
+  }
+}
+
+
+
+.product-card {
+  background: #e9e7d1;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* Bigger Image */
+.product-image {
+  width: 100%;
+  height: 300px; /* Increased size */
+  background: #fafafa;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+}
+
+.product-details {
+  margin-top: 18px;
+
+  .product-name {
+    font-size: 19px;
+    font-weight: 700;
+    color: #2d3436;
+    margin-bottom: 6px;
+  }
+
+  .product-short {
+    font-size: 14px;
+    color: #636e72;
+    margin-bottom: 14px;
+  }
+}
+
+.price-delivery {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+
+  .product-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #27ae60;
+  }
+
+  .product-delivery {
+    font-size: 13px;
+    padding: 4px 10px;
+    background: #e8e9eb;
+    border-radius: 8px;
+    color: #555;
+  }
+}
+
+/* Buttons - Left & Right Alignment */
+.action-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+
+  .left-btn {
+    flex: 1;
+  }
+
+  .right-btn {
+    display: flex;
+    gap: 6px;
+  }
+}
+
+/* Button Styles */
+.btn {
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.add {
+  background: #3498db;
+  color: #fff;
+
+  &:hover {
+    background: #2980b9;
+  }
+}
+
+.view {
+  background: #8e44ad;
+  color: #fff;
+
+  &:hover {
+    background: #6d2b8e;
+  }
+}
+
+.edit {
+  background: #f1c40f;
+  color: #000;
+
+  &:hover {
+    background: #d4ac0d;
+  }
+}
+
+.delete {
+  background: #e74c3c;
+  color: #fff;
+
+  &:hover {
+    background: #c0392b;
+  }
+}
+
+
+
+
+
+
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+
+  h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d3557;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    // Icon styling
+    span, emoji {
+      font-size: 32px; // make icon slightly bigger
+    }
+  }
+
+  h4 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #e63946;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 5px;
+
+    span, emoji {
+      font-size: 20px;
+    }
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .section-title {
+    h2 {
+      font-size: 24px;
+    }
+
+    h4 {
+      font-size: 16px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    h2 {
+      font-size: 20px;
+    }
+
+    h4 {
+      font-size: 14px;
+    }
+  }
+}
+

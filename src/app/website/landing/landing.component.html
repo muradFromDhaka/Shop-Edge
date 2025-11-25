@@ -1,0 +1,37 @@
+<!-- STATIC CART BUTTON (directly under navbar) -->
+<div class="cart-bar">
+  <button class="cart-navbar-btn" routerLink="/cart">
+    🛒 Cart ({{ cart.length }})
+  </button>
+  <h3 class="total-amount">Total Amount: ৳ {{ totalAmount }}</h3>
+</div>
+
+<div class="product-container">
+  <div class="section-title">
+  <h2>📦 Welcome to ShopEdge Products List</h2>
+</div>
+
+  <div class="product-grid">
+    <div class="product-card" *ngFor="let item of product">
+      <div class="product-image">
+        <img [src]="item.ProductImageUrl" [alt]="item.ProductName" />
+      </div>
+
+      <div class="product-info">
+        <h3 class="name">{{ item.ProductName }}</h3>
+        <p class="short">{{ item.ProductShortName }}</p>
+        <p class="price">৳ {{ item.ProductPrice }}</p>
+
+        <div class="btn-group">
+          <button class="cart-btn" (click)="addToCart(item)">
+            Add to Cart
+          </button>
+          <button class="view-btn" [routerLink]="['/productView', item.id]">
+            View Details
+          </button>
+          <button class="remove-btn" (click)="remove(item.id)">Remove</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

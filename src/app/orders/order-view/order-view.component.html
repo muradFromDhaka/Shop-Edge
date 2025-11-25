@@ -1,0 +1,26 @@
+<div class="order-view-card" *ngIf="orders">
+  <h2>Order Details</h2>
+
+  <div class="order-info">
+    <p><strong>Order ID:</strong> {{ orders.id }}</p>
+    <p><strong>Product:</strong> {{ orders.product }}</p>
+    <p><strong>User ID:</strong> {{ orders.userId }}</p>
+    <p><strong>Product ID:</strong> {{ orders.productId }}</p>
+    <p><strong>Quantity:</strong> {{ orders.quantity }}</p>
+    <p><strong>Total Price:</strong> {{ orders.totalPrice | currency }}</p>
+    <p><strong>Order Date:</strong> {{ orders.orderDate }}</p>
+    <p>
+      <strong>Status:</strong>
+      <span class="status" [ngClass]="orders.status.toLowerCase()">{{ orders.status }}</span>
+    </p>
+  </div>
+
+  <div class="action-btns">
+    <button routerLink="/order/orderList" class="btn back">Back to Orders</button>
+  </div>
+</div>
+
+<div *ngIf="!orders" class="no-order">
+  <p>Order not found.</p>
+</div>
+

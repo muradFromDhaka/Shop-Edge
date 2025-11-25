@@ -1,0 +1,65 @@
+<a routerLink="/layout/home" routerLinkActive="active">Back to home</a>
+<div class="product-form-container">
+  <form [formGroup]="productForm" (ngSubmit)="onSubmit()">
+
+    <h2>Create Product</h2>
+
+    <div class="form-grid">
+
+      <div class="form-field">
+        <label>Product SKU</label>
+        <input type="text" formControlName="ProductSku" />
+      </div>
+
+      <div class="form-field">
+        <label>Product Name</label>
+        <input type="text" formControlName="ProductName" />
+      </div>
+
+      <div class="form-field">
+        <label>Price</label>
+        <input type="number" formControlName="ProductPrice" />
+      </div>
+
+      <div class="form-field">
+        <label>Short Name</label>
+        <input type="text" formControlName="ProductShortName" />
+      </div>
+
+      <div class="form-field full-width">
+        <label>Description</label>
+        <textarea formControlName="ProductDescription"></textarea>
+      </div>
+
+      <div class="form-field">
+        <label>Created Date</label>
+        <input type="date" formControlName="CreatedDate" />
+      </div>
+
+      <div class="form-field">
+        <label>Delivery Time Span</label>
+        <input type="text" formControlName="DeliveryTimeSpan" />
+      </div>
+
+      <div class="form-field">
+        <label>Category ID</label>
+        <input type="number" formControlName="CategoryId" />
+      </div>
+
+      <div class="form-field">
+        <label>Image URL</label>
+        <input type="text" formControlName="ProductImageUrl" />
+      </div>
+
+      <div class="form-field">
+        <label>User ID</label>
+        <input type="number" formControlName="UserId" />
+      </div>
+
+    </div>
+
+    <button type="submit" [disabled]="productForm.invalid">Submit</button>
+
+  </form>
+</div>
+

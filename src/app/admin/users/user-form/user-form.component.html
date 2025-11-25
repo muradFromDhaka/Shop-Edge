@@ -1,0 +1,70 @@
+
+
+<a class="back"  routerLink="/user/userList" routerLinkActive="active">Back to userList</a>
+<div class="form-container">
+  <div class="form-card">
+    <h2>{{ id ? 'Update User' : 'Create User' }}</h2>
+
+    <form [formGroup]="userForm" (ngSubmit)="Onsubmit()">
+      <!-- Name -->
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" formControlName="name" placeholder="Enter full name" />
+        <small *ngIf="userForm.get('name')?.touched && userForm.get('name')?.invalid">
+          Name must be at least 5 characters.
+        </small>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" formControlName="email" placeholder="Enter email" />
+        <small *ngIf="userForm.get('email')?.touched && userForm.get('email')?.invalid">
+          Enter a valid email address.
+        </small>
+      </div>
+
+      <!-- Address -->
+      <div class="form-group">
+        <label>Address</label>
+        <input type="text" formControlName="address" placeholder="Enter address" />
+        <small *ngIf="userForm.get('address')?.touched && userForm.get('address')?.invalid">
+          Address is required.
+        </small>
+      </div>
+
+      <!-- Role -->
+      <div class="form-group">
+        <label>Role</label>
+        <select formControlName="roll">
+          <option value="" disabled>Select role</option>
+          <option value="Admin">Admin</option>
+          <option value="Vendor">Vendor</option>
+          <option value="Customer">Customer</option>
+        </select>
+        <small *ngIf="userForm.get('roll')?.touched && userForm.get('roll')?.invalid">
+          Role is required.
+        </small>
+      </div>
+
+      <!-- Image URL -->
+      <div class="form-group">
+        <label>Image URL</label>
+        <input type="text" formControlName="image" placeholder="Paste image URL" />
+        <small *ngIf="userForm.get('image')?.touched && userForm.get('image')?.invalid">
+          Image URL is required.
+        </small>
+      </div>
+
+      <!-- Preview -->
+      <div class="image-preview" *ngIf="userForm.get('image')?.value">
+        <img [src]="userForm.get('image')?.value" alt="Preview" />
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="submit-btn">
+        {{ id ? 'Update User' : 'Add User' }}
+      </button>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,72 @@
+<div class="order-form-container">
+ <button routerLink="/order/orderList" class="home">Go to Order List</button>
+  <h2>{{ id ? 'Edit Order' : 'Add New Order' }}</h2>
+
+  <form [formGroup]="orderForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label for="product">Product Name</label>
+      <input id="product" type="text" formControlName="product" />
+      <span *ngIf="orderForm.get('product')?.touched && orderForm.get('product')?.invalid" class="error">
+        Product name is required.
+      </span>
+    </div>
+
+    <div class="form-group">
+      <label for="userId">User ID</label>
+      <input id="userId" type="number" formControlName="userId" />
+      <span *ngIf="orderForm.get('userId')?.touched && orderForm.get('userId')?.invalid" class="error">
+        User ID is required.
+      </span>
+    </div>
+
+    <div class="form-group">
+      <label for="productId">Product ID</label>
+      <input id="productId" type="number" formControlName="productId" />
+      <span *ngIf="orderForm.get('productId')?.touched && orderForm.get('productId')?.invalid" class="error">
+        Product ID is required.
+      </span>
+    </div>
+
+    <div class="form-group">
+      <label for="quantity">Quantity</label>
+      <input id="quantity" type="number" formControlName="quantity" />
+      <span *ngIf="orderForm.get('quantity')?.touched && orderForm.get('quantity')?.invalid" class="error">
+        Quantity is required.
+      </span>
+    </div>
+
+    <div class="form-group">
+      <label for="totalPrice">Total Price</label>
+      <input id="totalPrice" type="number" formControlName="totalPrice" />
+      <span *ngIf="orderForm.get('totalPrice')?.touched && orderForm.get('totalPrice')?.invalid" class="error">
+        Total Price is required.
+      </span>
+    </div>
+
+    <div class="form-group">
+      <label for="orderDate">Order Date</label>
+      <input id="orderDate" type="date" formControlName="orderDate" />
+      <span *ngIf="orderForm.get('orderDate')?.touched && orderForm.get('orderDate')?.invalid" class="error">
+        Order date is required.
+      </span>
+    </div>
+
+    <div class="form-group">
+      <label for="status">Status</label>
+      <select id="status" formControlName="status">
+        <option value="">Select status</option>
+        <option value="Pending">Pending</option>
+        <option value="Processing">Processing</option>
+        <option value="Shipped">Shipped</option>
+        <option value="Delivered">Delivered</option>
+        <option value="Cancelled">Cancelled</option>
+      </select>
+      <span *ngIf="orderForm.get('status')?.touched && orderForm.get('status')?.invalid" class="error">
+        Status is required.
+      </span>
+    </div>
+
+    <button type="submit" class="submit-btn">{{ id ? 'Update Order' : 'Add Order' }}</button>
+  </form>
+</div>
+

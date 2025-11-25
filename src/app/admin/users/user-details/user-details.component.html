@@ -1,0 +1,16 @@
+<div class="user-details-card" *ngIf="users">
+  <div class="user-image">
+    <img [src]="users.image" [alt]="users.name" />
+  </div>
+  <div class="user-info">
+    <h2>{{ users.name }}</h2>
+    <p><strong>Email:</strong> {{ users.email }}</p>
+    <p><strong>Address:</strong> {{ users.address }}</p>
+    <p><strong>Role:</strong> {{ users.roll }}</p>
+    <button routerLink="/user/userList" routerLinkActive="active">Back to List</button>
+  </div>
+</div>
+
+<div *ngIf="!users" class="no-user">
+  <p>User not found.</p>
+</div>

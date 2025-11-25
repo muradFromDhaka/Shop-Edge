@@ -1,0 +1,150 @@
+.user-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+
+  .top-links {
+    margin-bottom: 20px;
+
+    a {
+      text-decoration: none;
+      color: #fff;
+      background-color: #007bff;
+      padding: 8px 16px;
+      border-radius: 5px;
+      font-weight: 500;
+      margin-right: 10px;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: #0056b3;
+      }
+    }
+  }
+
+  .user-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f8f9fa;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .user-image {
+      flex-shrink: 0;
+
+      img {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid #007bff;
+      }
+    }
+
+    .user-details {
+      flex: 1;
+      margin-left: 20px;
+
+      .user-name {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+
+      .user-email,
+      .user-address {
+        font-size: 14px;
+        color: #555;
+        margin-bottom: 3px;
+      }
+
+      .user-role {
+        display: inline-block;
+        padding: 3px 8px;
+        background-color: #e0e0e0;
+        border-radius: 5px;
+        font-size: 12px;
+        font-weight: 500;
+      }
+    }
+
+    .right-btn {
+      display: flex;
+      gap: 10px;
+
+      .btn {
+        padding: 6px 12px;
+        border: none;
+        border-radius: 5px;
+        color: #fff;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background-color 0.3s;
+
+        &.view {
+          background-color: #17a2b8;
+          &:hover {
+            background-color: #117a8b;
+          }
+        }
+
+        &.edit {
+          background-color: #ffc107;
+          color: #000;
+          &:hover {
+            background-color: #e0a800;
+          }
+        }
+      }
+
+      .delete-btn {
+        background-color: #dc3545;
+        color: #fff;
+        border: none;
+        padding: 6px 12px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background-color 0.3s;
+
+        &:hover {
+          background-color: #a71d2a;
+        }
+      }
+    }
+  }
+
+  // Responsive for mobile
+  @media (max-width: 768px) {
+    .user-card {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .user-details {
+        margin-left: 0;
+        margin-top: 10px;
+      }
+
+      .right-btn {
+        flex-direction: row;
+        gap: 10px;
+        margin-top: 10px;
+        width: 100%;
+
+        .btn,
+        .delete-btn {
+          flex: 1;
+        }
+      }
+    }
+  }
+}

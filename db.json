@@ -1,0 +1,502 @@
+{
+  "products": [
+    {
+      "ProductSku": "fddf",
+      "ProductName": "Smart Fridge",
+      "ProductPrice": 45000,
+      "ProductShortName": "Refrigerator",
+      "ProductDescription": "ererere",
+      "CreatedDate": "2025-11-13",
+      "DeliveryTimeSpan": "3-4 days",
+      "CategoryId": 34,
+      "ProductImageUrl": "https://i.ytimg.com/vi/TdSAkWIXydw/maxresdefault.jpg",
+      "UserId": 34,
+      "id": "54"
+    },
+    {
+      "ProductSku": "dfdsfsd",
+      "ProductName": "Smart Electric Spice Grinder – 950W",
+      "ProductPrice": 5000,
+      "ProductShortName": "Grinder ",
+      "ProductDescription": "dfgdgf",
+      "CreatedDate": "2025-11-21",
+      "DeliveryTimeSpan": "5 days",
+      "CategoryId": 34,
+      "ProductImageUrl": "https://resellkori.com/wp-content/uploads/2025/06/51UIR3yHPVL._AC_UF8941000_QL80_.jpg",
+      "UserId": 23,
+      "id": "100"
+    },
+    {
+      "ProductSku": "xcvxv",
+      "ProductName": "Smart fridge",
+      "ProductPrice": 500,
+      "ProductShortName": "Refrigerator",
+      "ProductDescription": "Smart Refrigerator",
+      "CreatedDate": "2025-11-20",
+      "DeliveryTimeSpan": "2-3 days",
+      "CategoryId": 23,
+      "ProductImageUrl": "https://www.cnet.com/a/img/resize/a055f8c87a2ca62b1d2bfaf527fe9f6849c05b91/hub/2016/05/03/da5323d7-c3bb-4f2e-9cae-121c427f23bb/samsungsmartfridgeproductphotos-1.jpg?auto=webp&fit=crop&height=1200&width=1200",
+      "UserId": 34,
+      "id": "99"
+    },
+    {
+      "ProductSku": "bgvcbc",
+      "ProductName": "Smart Watch",
+      "ProductPrice": 450,
+      "ProductShortName": "sdfsder",
+      "ProductDescription": "fdfsdfsd",
+      "CreatedDate": "2025-11-21",
+      "DeliveryTimeSpan": "4 days",
+      "CategoryId": 23,
+      "ProductImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAD0qb6OXYu09bwP-4m9VcSgj46MNkvUfDQpR9s7dJA4Vk_yYomxBbdrlNshgVpd9bQlM&usqp=CAU",
+      "UserId": 43,
+      "id": "21"
+    },
+    {
+      "ProductSku": "PRD001",
+      "ProductName": "Wireless Mouse",
+      "ProductPrice": 450,
+      "ProductShortName": "Mouse",
+      "ProductDescription": "High precision wireless mouse",
+      "CreatedDate": "2025-11-22",
+      "DeliveryTimeSpan": "3 days",
+      "CategoryId": 10,
+      "ProductImageUrl": "https://www.power-x.in/cdn/shop/files/litetouch-u100-wired-mousepowerx-the-technology-people-254480.jpg?v=1739959779&width=3000",
+      "UserId": 5,
+      "id": "22"
+    },
+    {
+      "ProductSku": "PRD002",
+      "ProductName": "Mechanical Keyboard",
+      "ProductPrice": 75,
+      "ProductShortName": "Keyboard",
+      "ProductDescription": "RGB backlit mechanical keyboard",
+      "CreatedDate": "2025-11-23",
+      "DeliveryTimeSpan": "4 days",
+      "CategoryId": 10,
+      "ProductImageUrl": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "UserId": 6,
+      "id": "23"
+    },
+    {
+      "ProductSku": "PRD003",
+      "ProductName": "Gaming Headset",
+      "ProductPrice": 60,
+      "ProductShortName": "Headset",
+      "ProductDescription": "Over-ear surround sound gaming headset",
+      "CreatedDate": "2025-11-24",
+      "DeliveryTimeSpan": "2-3 days",
+      "CategoryId": 11,
+      "ProductImageUrl": "https://images-cdn.ubuy.co.in/6624868973647a707e5b8399-2024-new-gaming-headset-for-pc-ps4.jpg",
+      "UserId": 7,
+      "id": "24"
+    },
+    {
+      "ProductSku": "PRD004",
+      "ProductName": "Laptop Stand",
+      "ProductPrice": 40,
+      "ProductShortName": "Stand",
+      "ProductDescription": "Adjustable aluminum laptop stand",
+      "CreatedDate": "2025-11-25",
+      "DeliveryTimeSpan": "5 days",
+      "CategoryId": 12,
+      "ProductImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgFV4UxM7ozSZmlBxaJJmuvxJqkJmbgyQfQg&s",
+      "UserId": 8,
+      "id": "25"
+    },
+    {
+      "ProductSku": "PRD005",
+      "ProductName": "Smartwatch",
+      "ProductPrice": 150,
+      "ProductShortName": "Watch",
+      "ProductDescription": "Waterproof smartwatch with heart rate monitor",
+      "CreatedDate": "2025-11-26",
+      "DeliveryTimeSpan": "3-4 days",
+      "CategoryId": 13,
+      "ProductImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3jnDj4WIfCtvD-3yzgEqA21vjF31mXyu2YA&s",
+      "UserId": 9,
+      "id": "26"
+    },
+    {
+      "ProductSku": "PRD006",
+      "ProductName": "Bluetooth Speaker",
+      "ProductPrice": 55,
+      "ProductShortName": "Speaker",
+      "ProductDescription": "Portable Bluetooth speaker with deep bass",
+      "CreatedDate": "2025-11-27",
+      "DeliveryTimeSpan": "3 days",
+      "CategoryId": 14,
+      "ProductImageUrl": "https://i.guim.co.uk/img/media/c6af49070512c0a410854a21ccc278910fb23d8b/0_179_5386_3234/master/5386.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=41d3d323639ba9ab3970ca4774b15206",
+      "UserId": 5,
+      "id": "27"
+    },
+    {
+      "ProductSku": "PRD007",
+      "ProductName": "External Hard Drive",
+      "ProductPrice": 80,
+      "ProductShortName": "HDD",
+      "ProductDescription": "1TB external hard drive USB 3.0",
+      "CreatedDate": "2025-11-28",
+      "DeliveryTimeSpan": "4 days",
+      "CategoryId": 15,
+      "ProductImageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/dam/pol-MMT-625240-PortableStorageEvergreen_DER-52e98c73-f388-48e4-abc8-7049c2e9f505.jpg;maxHeight=455;maxWidth=815",
+      "UserId": 6,
+      "id": "28"
+    },
+    {
+      "ProductSku": "PRD008",
+      "ProductName": "Fitness Tracker",
+      "ProductPrice": 120,
+      "ProductShortName": "Tracker",
+      "ProductDescription": "Smart fitness tracker with sleep monitoring",
+      "CreatedDate": "2025-11-29",
+      "DeliveryTimeSpan": "2-3 days",
+      "CategoryId": 13,
+      "ProductImageUrl": "https://cdn.mos.cms.futurecdn.net/Pk5ydxYo6ty2Q4SX9vznP6.jpg",
+      "UserId": 7,
+      "id": "29"
+    },
+    {
+      "id": "30",
+      "ProductSku": "PRD009",
+      "ProductName": "Desk Lamp",
+      "ProductPrice": 35,
+      "ProductShortName": "Lamp",
+      "ProductDescription": "LED desk lamp with adjustable brightness",
+      "CreatedDate": "2025-11-30",
+      "DeliveryTimeSpan": "3-4 days",
+      "CategoryId": 12,
+      "ProductImageUrl": "https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&fit=crop&w=500&q=60",
+      "UserId": 8
+    },
+    {
+      "ProductSku": "PRD010",
+      "ProductName": "Wireless Earbuds",
+      "ProductPrice": 65,
+      "ProductShortName": "Earbuds",
+      "ProductDescription": "True wireless earbuds with noise cancellation",
+      "CreatedDate": "2025-12-01",
+      "DeliveryTimeSpan": "2 days",
+      "CategoryId": 14,
+      "ProductImageUrl": "https://www.startech.com.bd/image/cache/catalog/earbuds/soundpeats/clear/clear-01-500x500.webp",
+      "UserId": 9,
+      "id": "31"
+    },
+    {
+      "ProductSku": "PRD011",
+      "ProductName": "Portable Charger",
+      "ProductPrice": 40,
+      "ProductShortName": "Charger",
+      "ProductDescription": "10000mAh portable charger for phones and tablets",
+      "CreatedDate": "2025-12-02",
+      "DeliveryTimeSpan": "3 days",
+      "CategoryId": 14,
+      "ProductImageUrl": "https://media.wired.com/photos/67db15c1bbe1ab91abda9f5f/4:3/w_640%2Cc_limit/Anker-Laptop-Power-Bank-(in-hand)-Reviewer-Photo-SOURCE-Simon-Hill.jpg",
+      "UserId": 5,
+      "id": "32"
+    },
+    {
+      "ProductSku": "PRD012",
+      "ProductName": "Laptop Backpack",
+      "ProductPrice": 70,
+      "ProductShortName": "Backpack",
+      "ProductDescription": "Waterproof laptop backpack with multiple compartments",
+      "CreatedDate": "2025-12-03",
+      "DeliveryTimeSpan": "4 days",
+      "CategoryId": 16,
+      "ProductImageUrl": "https://shop.samsonite.com/dw/image/v2/BBZB_PRD/on/demandware.static/-/Sites-product-catalog/default/dwd004e275/collections/_samsonite/detour/500x500/1444201612_TravelBP.jpg?sw=400&sh=400",
+      "UserId": 6,
+      "id": "33"
+    },
+    {
+      "id": "34",
+      "ProductSku": "PRD013",
+      "ProductName": "Smartphone Stand",
+      "ProductPrice": 20,
+      "ProductShortName": "Stand",
+      "ProductDescription": "Adjustable phone stand for desk use",
+      "CreatedDate": "2025-12-04",
+      "DeliveryTimeSpan": "2 days",
+      "CategoryId": 12,
+      "ProductImageUrl": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=500&q=60",
+      "UserId": 7
+    },
+    {
+      "ProductSku": "PRD014",
+      "ProductName": "USB-C Hub",
+      "ProductPrice": 45,
+      "ProductShortName": "Hub",
+      "ProductDescription": "Multi-port USB-C hub with HDMI and USB 3.0 ports",
+      "CreatedDate": "2025-12-05",
+      "DeliveryTimeSpan": "3-4 days",
+      "CategoryId": 15,
+      "ProductImageUrl": "https://cabletimetech.com/cdn/shop/files/1_c7af1194-4809-4af5-a35f-15fc6d5c6e85.jpg?v=1719545250&width=900",
+      "UserId": 8,
+      "id": "35"
+    },
+    {
+      "ProductSku": "fdsfsdfs",
+      "ProductName": "Laptop",
+      "ProductPrice": 43344,
+      "ProductShortName": "Laptop",
+      "ProductDescription": "fghfjhjgfg",
+      "CreatedDate": "2025-11-23",
+      "DeliveryTimeSpan": "3-4 days",
+      "CategoryId": 3443,
+      "ProductImageUrl": "https://cdn.thewirecutter.com/wp-content/media/2024/07/laptopstopicpage-2048px-3685-3x2-1.jpg?auto=webp&quality=75&crop=1:1,smart&width=1024",
+      "UserId": 12,
+      "id": "04de"
+    },
+    {
+      "id": "681e",
+      "ProductSku": "TS-RED-M-001",
+      "ProductName": "Light Emitting Diode",
+      "ProductPrice": 23456,
+      "ProductShortName": "LED",
+      "ProductDescription": "dsdfgsdfdfsd",
+      "CreatedDate": "2025-11-11",
+      "DeliveryTimeSpan": "3 days",
+      "CategoryId": 23,
+      "ProductImageUrl": "https://m.media-amazon.com/images/I/71G3w6wIhZL._AC_UF1000,1000_QL80_.jpg",
+      "UserId": 21
+    },
+    {
+      "id": "d4cf",
+      "ProductSku": "tr-43",
+      "ProductName": "Light Emitting Diode",
+      "ProductPrice": 50000,
+      "ProductShortName": "LED",
+      "ProductDescription": "dfdfdfdf",
+      "CreatedDate": "2025-11-19",
+      "DeliveryTimeSpan": "4 days",
+      "CategoryId": 32,
+      "ProductImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh6EvUQOkQn-bbYbrAZJkoONonY8U1ajr06A&s",
+      "UserId": 34
+    },
+    {
+      "ProductSku": "watch",
+      "ProductName": "Smart watch",
+      "ProductPrice": 434,
+      "ProductShortName": "watch",
+      "ProductDescription": "watch",
+      "CreatedDate": "2025-11-12",
+      "DeliveryTimeSpan": "3 d",
+      "CategoryId": 32,
+      "ProductImageUrl": "https://jackmasonbrand.com/cdn/shop/articles/Blog_ElevateCasual_Hero_3024x1481.jpg?v=1655311501",
+      "UserId": 32,
+      "id": "9eb9"
+    }
+  ],
+  "users": [
+    {
+      "id": "2",
+      "name": "Nishat Jahan",
+      "email": "nishatj@mail.com",
+      "address": "Chittagong, Bangladesh",
+      "roll": "Vendor",
+      "image": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Jannat Ara",
+      "email": "jannat@mail.com",
+      "address": "Sylhet, Bangladesh",
+      "roll": "Customer",
+      "image": "https://randomuser.me/api/portraits/women/68.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Mahin Ahmed",
+      "email": "mahin@mail.com",
+      "address": "Khulna, Bangladesh",
+      "roll": "Vendor",
+      "image": "https://randomuser.me/api/portraits/men/21.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Arif Hasan",
+      "email": "arif@mail.com",
+      "address": "Dhaka, Bangladesh",
+      "roll": "Customer",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Rumana Akter",
+      "email": "rumana@mail.com",
+      "address": "Chittagong, Bangladesh",
+      "roll": "Vendor",
+      "image": "https://randomuser.me/api/portraits/women/22.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Sabbir Rahman",
+      "email": "sabbir@mail.com",
+      "address": "Sylhet, Bangladesh",
+      "roll": "Customer",
+      "image": "https://randomuser.me/api/portraits/men/33.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Tanvir Islam",
+      "email": "tanvir@mail.com",
+      "address": "Rajshahi, Bangladesh",
+      "roll": "Vendor",
+      "image": "https://randomuser.me/api/portraits/men/44.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Fatema Begum",
+      "email": "fatema@mail.com",
+      "address": "Khulna, Bangladesh",
+      "roll": "Customer",
+      "image": "https://randomuser.me/api/portraits/women/55.jpg"
+    },
+    {
+      "name": "Shawrob",
+      "email": "shawrob@gmail.com",
+      "address": "Sylhet , Bangladesh",
+      "roll": "Customer",
+      "image": "https://images.unsplash.com/photo-1597204081767-4c14a6b7cbec?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2luZ2xlJTIwcGVyc29ufGVufDB8fDB8fHww",
+      "id": "88"
+    },
+    {
+      "id": "35d2",
+      "name": "Shosmita",
+      "email": "shosmita@gmail.com",
+      "address": "Mirpur, Dhaka",
+      "roll": "Admin",
+      "image": "https://cdn.psychologytoday.com/sites/default/files/styles/article-inline-half/public/field_blog_entry_images/shutterstock_105623048_0.jpg?itok=mOnLl-Xk"
+    },
+    {
+      "id": "29b8",
+      "name": "Jems Smitt",
+      "email": "smitt@gmail.com",
+      "address": "New Yourk, USA.",
+      "roll": "Customer",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwmkzJ1ZzQqpg04cx7fdSDVBIwSitgB6CCvQ&s"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "product": "Laptop",
+      "userId": 1,
+      "productId": 101,
+      "quantity": 2,
+      "totalPrice": 1500,
+      "orderDate": "2025-11-15",
+      "status": "Pending"
+    },
+    {
+      "id": "2",
+      "product": "Smartphone",
+      "userId": 2,
+      "productId": 102,
+      "quantity": 1,
+      "totalPrice": 700,
+      "orderDate": "2025-11-14",
+      "status": "Processing"
+    },
+    {
+      "id": "3",
+      "product": "Headphones",
+      "userId": 3,
+      "productId": 103,
+      "quantity": 3,
+      "totalPrice": 300,
+      "orderDate": "2025-11-13",
+      "status": "Shipped"
+    },
+    {
+      "id": "4",
+      "product": "Keyboard",
+      "userId": 4,
+      "productId": 104,
+      "quantity": 1,
+      "totalPrice": 50,
+      "orderDate": "2025-11-12",
+      "status": "Delivered"
+    },
+    {
+      "id": "5",
+      "product": "Monitor",
+      "userId": 5,
+      "productId": 105,
+      "quantity": 2,
+      "totalPrice": 400,
+      "orderDate": "2025-11-11",
+      "status": "Cancelled"
+    },
+    {
+      "id": "6",
+      "product": "Laptop",
+      "userId": 3,
+      "productId": 21,
+      "quantity": 1,
+      "totalPrice": 65000,
+      "orderDate": "2025-11-10",
+      "status": "Delivered"
+    },
+    {
+      "id": "7",
+      "product": "Wireless Earbuds",
+      "userId": 1,
+      "productId": 54,
+      "quantity": 2,
+      "totalPrice": 5000,
+      "orderDate": "2025-11-12",
+      "status": "Shipped"
+    },
+    {
+      "id": "8",
+      "product": "Digital Camera",
+      "userId": 4,
+      "productId": 23,
+      "quantity": 1,
+      "totalPrice": 30000,
+      "orderDate": "2025-11-13",
+      "status": "Processing"
+    },
+    {
+      "id": "9",
+      "product": "Smartwatch",
+      "userId": 2,
+      "productId": 34,
+      "quantity": 1,
+      "totalPrice": 12000,
+      "orderDate": "2025-11-14",
+      "status": "Pending"
+    },
+    {
+      "id": "10",
+      "product": "Bluetooth Speaker",
+      "userId": 5,
+      "productId": 4,
+      "quantity": 3,
+      "totalPrice": 15000,
+      "orderDate": "2025-11-15",
+      "status": "Cancelled"
+    },
+    {
+      "id": "27d6",
+      "product": "Smart Phone",
+      "userId": 12,
+      "productId": 43,
+      "quantity": 3,
+      "totalPrice": 85465,
+      "orderDate": "2025-11-28",
+      "status": "Pending"
+    },
+    {
+      "id": "819b",
+      "product": "Smart watch",
+      "userId": 23,
+      "productId": 12,
+      "quantity": 12,
+      "totalPrice": 8764,
+      "orderDate": "2025-11-28",
+      "status": "Delivered"
+    }
+  ]
+}

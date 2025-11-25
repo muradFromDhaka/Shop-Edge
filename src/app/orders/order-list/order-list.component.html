@@ -1,0 +1,32 @@
+<div class="admin-nav">
+  <button routerLink="/layout/home" class="nav-btn">Admin Home</button>
+  <button routerLink="/order/orderForm" routerLinkActive="active" class="nav-btn">Order Now</button>
+</div>
+
+<div class="order-container">
+  <h2>Order List</h2>
+  <div class="order-grid">
+    <div class="order-card" *ngFor="let order of orders">
+      <div class="order-info">
+        <p><strong>Order ID:</strong> {{ order.id }}</p>
+        <p><strong>Product:</strong> {{ order.product }}</p>
+        <p><strong>User ID:</strong> {{ order.userId }}</p>
+        <p><strong>Quantity:</strong> {{ order.quantity }}</p>
+        <p><strong>Total Price:</strong> {{ order.totalPrice | currency }}</p>
+        <p><strong>Order Date:</strong> {{ order.orderDate }}</p>
+        <p>
+          <strong>Status:</strong>
+          <span class="status" [ngClass]="order.status.toLowerCase()">
+            {{ order.status }}
+          </span>
+        </p>
+      </div>
+
+      <div class="order-actions">
+        <button class="btn view" [routerLink]="['/order/viewOrder', order.id]">View</button>
+        <button class="btn edit" [routerLink]="['/order/editForm', order.id]">Edit</button>
+        <button class="btn delete" (click)="deleteOrders(order.id!)">Delete</button>
+      </div>
+    </div>
+  </div>
+</div>

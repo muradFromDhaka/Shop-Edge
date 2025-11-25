@@ -1,0 +1,28 @@
+<div class="view-container" *ngIf="product">
+  <div class="view-card">
+
+    <div class="image-section">
+      <img [src]="product.ProductImageUrl" [alt]="product.ProductName" />
+    </div>
+
+    <div class="info-section">
+      <h2 class="title">{{ product.ProductName }}</h2>
+      <p class="short">{{ product.ProductShortName }}</p>
+
+      <p class="price">৳ {{ product.ProductPrice }}</p>
+
+      <p class="description">{{ product.ProductDescription }}</p>
+
+      <div class="details">
+        <span><strong>SKU:</strong> {{ product.ProductSku }}</span>
+        <span><strong>Category:</strong> {{ product.CategoryId }}</span>
+        <span><strong>Delivery:</strong> {{ product.DeliveryTimeSpan }}</span>
+        <span><strong>Date:</strong> {{ product.CreatedDate }}</span>
+      </div>
+
+      <button class="back-btn" [routerLink]="['/shop']">← Back to Shop</button>
+    </div>
+
+  </div>
+</div>
+

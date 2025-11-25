@@ -1,0 +1,155 @@
+
+.admin-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 20px 0;
+
+  .nav-btn {
+    padding: 10px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+    color: #fff;
+    transition: 0.3s ease;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.18);
+      background: linear-gradient(135deg, #43a047, #1b5e20);
+    }
+
+    &.active {
+      background: #0288d1 !important;
+      box-shadow: 0 4px 10px rgba(2, 136, 209, 0.3);
+    }
+  }
+}
+
+
+.order-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 16px;
+
+  .home{
+    background: darkblue;
+    color: whitesmoke;
+    border-radius: 8px;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #333;
+  }
+
+  .order-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); // 4 cards per row
+    gap: 16px;
+  }
+
+  .order-card {
+    background-color: #d5ace2;
+
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .order-info {
+      p {
+        margin: 4px 0;
+        font-size: 0.9rem;
+        color: #555;
+
+        strong {
+          color: #333;
+        }
+
+        .status {
+          padding: 2px 6px;
+          border-radius: 6px;
+          font-weight: 500;
+          text-transform: capitalize;
+          &.pending {
+            background-color: #fff3cd;
+            color: #856404;
+          }
+          &.processing {
+            background-color: #d1ecf1;
+            color: #0c5460;
+          }
+          &.shipped {
+            background-color: #cce5ff;
+            color: #004085;
+          }
+          &.delivered {
+            background-color: #d4edda;
+            color: #155724;
+          }
+          &.cancelled {
+            background-color: #f8d7da;
+            color: #721c24;
+          }
+        }
+      }
+    }
+
+    .order-actions {
+      display: flex;
+      justify-content: flex-end; // Align buttons to the right
+      gap: 8px; // Space between buttons
+      margin-top: 12px;
+
+      .btn {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+
+        &.view {
+          background-color: #4caf50;
+          color: #fff;
+          &:hover {
+            background-color: #3e8e41;
+          }
+        }
+        &.edit {
+          background-color: #2196f3;
+          color: #fff;
+          &:hover {
+            background-color: #0b79d0;
+          }
+        }
+        &.delete {
+          background-color: #f44336;
+          color: #fff;
+          &:hover {
+            background-color: #c62828;
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .order-grid {
+      grid-template-columns: repeat(2, 1fr); // 2 cards per row on tablets
+    }
+  }
+
+  @media (max-width: 600px) {
+    .order-grid {
+      grid-template-columns: 1fr; // 1 card per row on mobile
+    }
+  }
+}
